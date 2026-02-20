@@ -15,10 +15,10 @@ Play with your friend, test your logic, and enjoy the smooth UI animations! 🏆
 <div align="center">
 
 ### 🟢 Game Start
-<img src="./imgg/a1.png" width="400"/>
+<img src="./imgg/a1.png"/>
 
 ### 🎮 Gameplay
-<img src="./imgg/a2.png" width="400"/>
+<img src="./imgg/a2.png"/>
 
 
 </div>
